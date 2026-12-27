@@ -1,0 +1,67 @@
+Final master publication allowlist
+All destination paths are relative to the repository root.
+
+.gitignore <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+DIFF-INVENTORY.tsv <- generated master diff/review artifact
+GLOBAL-PREUPLOAD.cfg <- AOSP manifest tag android-17.0.0_r2 commit 8946a827cad2f74782fc4aa96ce9196e56a40d15
+INVENTORY.tsv <- generated for final master repository
+PUBLICATION-REVIEW.md <- generated master diff/review artifact
+PUBLISH-ALLOWLIST.txt <- generated for final master repository
+README.md <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130 plus master overlay section
+SHA256SUMS.txt <- generated for final master repository
+VERIFICATION.txt <- generated for final master repository
+aosp/GLOBAL-PREUPLOAD.cfg <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+aosp/default.xml <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+default.xml <- AOSP manifest tag android-17.0.0_r2 commit 8946a827cad2f74782fc4aa96ce9196e56a40d15
+device/lenovo/achilles6_row_wifi/AndroidProducts.mk <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+device/lenovo/achilles6_row_wifi/BoardConfig.mk <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+device/lenovo/achilles6_row_wifi/README.md <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+device/lenovo/achilles6_row_wifi/achilles6_row_wifi.mk <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+device/lenovo/achilles6_row_wifi/device.mk <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+device/lenovo/achilles6_row_wifi/sepolicy/file_contexts <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+device/lenovo/achilles6_row_wifi/sepolicy/property_contexts <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+device/padpro/Android.bp <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+device/padpro/AndroidProducts.mk <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+device/padpro/BoardConfig.mk <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+device/padpro/device.mk <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+device/padpro/padpro.mk <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+device/padpro/sepolicy/file_contexts <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+device/padpro/sepolicy/surfaceflinger.te <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/lenovo/FLASH-RUNBOOK.md <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/lenovo/PATCH-MANIFEST.json <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/lenovo/PATCH-REPORT.md <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/lenovo/README.md <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/lenovo/SHA256SUMS.txt <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/lenovo/evidence/disasm_0x1B0B4-0x1B190_STOCK_sbc_printk.txt <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/lenovo/evidence/disasm_0x40848-0x40AC0_STOCK.txt <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/lenovo/evidence/disasm_0x441E0-0x44240_STOCK_md_auth.txt <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/lenovo/evidence/disasm_0x53508-0x53580_STOCK_dmverity_ui.txt <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/lenovo/evidence/disasm_0x53608-0x53860_STOCK.txt <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/lenovo/evidence/disasm_patched_sites.txt <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/lenovo/evidence/thunks_fullscan.json <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/lenovo/lk-noorange-v1.img <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/lenovo/scripts/apply_patch.py <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/lenovo/scripts/branch_census.py <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/lenovo/scripts/disasm_region.py <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/lenovo/scripts/runbook_dryrun.sh <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/lenovo/scripts/scan_xrefs.py <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/lenovo/scripts/validate_gates.py <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/padpro/PATCH-MANIFEST.json <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/padpro/PATCH-REPORT.md <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/padpro/README.md <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/padpro/SHA256SUMS.txt <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/padpro/evidence/disasm_0x22E0-0x24E0_STOCK.txt <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/padpro/evidence/disasm_caller_0x24E4-0x2560.txt <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/padpro/evidence/disasm_helpers_pre_0x2F1A8.txt <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/padpro/evidence/disasm_helpers_shared_STOCK.txt <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/padpro/evidence/thunks_fullscan.json <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/padpro/lk-noorange-v1.img <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/padpro/scripts/apply_patch.py <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/padpro/scripts/branch_census.py <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/padpro/scripts/disasm_region.py <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/padpro/scripts/scan_xrefs.py <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+orange/padpro/scripts/validate_gates.py <- cleaned export commit 91becca69c0c9cc527c9a3800d529e7610454130
+
+Excluded from this repository: source .git and .repo metadata, out/ trees, build outputs, backups, logs, caches, stock inputs, credentials/private dumps, unrelated evidence, scratch files, and any local path dumps.
+All 56 files from the approved cleaned export are retained locally; no export payload file is excluded from this local master.
+External redistribution of sealed LK images and binary-derived evidence remains blocked pending license approval or a source-only variant.

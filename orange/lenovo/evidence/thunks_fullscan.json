@@ -1,0 +1,202 @@
+{
+ "anchors": {
+  "0x87428": "boot state: orange",
+  "0x8743c": "boot state: yellow",
+  "0x87450": "boot state: red",
+  "0x87464": "boot state: green",
+  "0x87478": "boot state: unknown",
+  "0x87490": "yellow state",
+  "0x874a0": "Your device has loaded a different operating system",
+  "0x874e0": "Cannot get custom public key, abort in 5 seconds",
+  "0x87530": "Yes (Volume UP)   : Confirm and Boot.",
+  "0x87558": "No  (Volume Down) : Abort.",
+  "0x87578": "Orange State",
+  "0x87588": "Your device has been unlocked and can't be trusted",
+  "0x875bc": "Your device will boot in 5 seconds",
+  "0x875e0": "Red State",
+  "0x875ec": "Your device has failed verification and may not",
+  "0x87620": "Please download %s image with correct signature",
+  "0x87654": "or disable verified boot.",
+  "0x87670": "Your device will reboot in 5 seconds.",
+  "0x87698": "androidboot.verifiedbootstate=orange",
+  "0x876c0": "androidboot.verifiedbootstate=yellow",
+  "0x876e8": "androidboot.verifiedbootstate=red",
+  "0x8770c": "androidboot.verifiedbootstate=green",
+  "0x87730": "Your device has wrong setting and may not",
+  "0x8775c": "work properly",
+  "0x8f8e4": "dm-verity corruption",
+  "0x8f918": "It can't be trusted and may not work properly.",
+  "0x8f938": "work properly.",
+  "0x79b88": "Verified boot is enabled.",
+  "0x79ba4": "Please download %s image with corret signature or disable verified boot."
+ },
+ "hits": {
+  "0x87428": [
+   [
+    "thunk16",
+    264304,
+    264306
+   ]
+  ],
+  "0x8743c": [
+   [
+    "thunk16",
+    264340,
+    264342
+   ]
+  ],
+  "0x87450": [
+   [
+    "thunk16",
+    264368,
+    264370
+   ]
+  ],
+  "0x87464": [
+   [
+    "thunk16",
+    264322,
+    264324
+   ]
+  ],
+  "0x87478": [
+   [
+    "thunk16",
+    264358,
+    264360
+   ]
+  ],
+  "0x87490": [],
+  "0x874a0": [],
+  "0x874e0": [],
+  "0x87530": [],
+  "0x87558": [],
+  "0x87578": [
+   [
+    "thunk16",
+    264426,
+    264428
+   ]
+  ],
+  "0x87588": [
+   [
+    "thunk16",
+    264434,
+    264436
+   ]
+  ],
+  "0x875bc": [
+   [
+    "thunk16",
+    264442,
+    264444
+   ]
+  ],
+  "0x875e0": [
+   [
+    "thunk16",
+    264570,
+    264572
+   ]
+  ],
+  "0x875ec": [
+   [
+    "thunk16",
+    264578,
+    264580
+   ]
+  ],
+  "0x87620": [
+   [
+    "thunk16",
+    264594,
+    264598
+   ]
+  ],
+  "0x87654": [
+   [
+    "thunk16",
+    264604,
+    264606
+   ],
+   [
+    "thunk16",
+    279050,
+    279052
+   ]
+  ],
+  "0x87670": [
+   [
+    "thunk16",
+    264612,
+    264614
+   ]
+  ],
+  "0x87698": [
+   [
+    "thunk16",
+    264810,
+    264812
+   ]
+  ],
+  "0x876c0": [
+   [
+    "thunk16",
+    264786,
+    264788
+   ]
+  ],
+  "0x876e8": [
+   [
+    "thunk16",
+    264798,
+    264800
+   ]
+  ],
+  "0x8770c": [
+   [
+    "thunk16",
+    264822,
+    264824
+   ]
+  ],
+  "0x87730": [],
+  "0x8775c": [],
+  "0x8f8e4": [
+   [
+    "thunk16",
+    341288,
+    341290
+   ]
+  ],
+  "0x8f918": [
+   [
+    "thunk16",
+    341304,
+    341306
+   ]
+  ],
+  "0x8f938": [
+   [
+    "thunk16",
+    264586,
+    264588
+   ]
+  ],
+  "0x79b88": [
+   [
+    "thunk16",
+    110972,
+    110974
+   ]
+  ],
+  "0x79ba4": [
+   [
+    "thunk16",
+    110858,
+    110862
+   ]
+  ]
+ },
+ "thunk16_count": 7107
+}

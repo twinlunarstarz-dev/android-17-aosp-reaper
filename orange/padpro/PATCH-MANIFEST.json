@@ -1,0 +1,51 @@
+{
+  "artifact": "lk-noorange-v1.img",
+  "base": {
+    "path": "stock/lk.img",
+    "sha256": "19d5efb23a0ba28942ab18807bbc465dbb7d2dbecfbb46e223e8b38d533d94ef",
+    "size": 2097152
+  },
+  "patched_sha256": "c3e822f77326b75e38a203c12a5939303c76b6acf7147d65deee6010fa4167e3",
+  "edits": [
+    {
+      "id": "S1",
+      "offset": "0x23aa",
+      "old": "0b 48 78 44",
+      "new": "00 20 08 bd",
+      "fn": "orange_ui_fn_B",
+      "rationale": "Skip 3x print_text(Orange-State trio) + TOPRGU feed + mdelay(5000) + TOPRGU feed; keep preamble (0x2F224/0x2F214/div2/0x2F1D0 conditional stores) and return 0 identically to stock."
+    },
+    {
+      "id": "S2",
+      "offset": "0x23fa",
+      "old": "0d 48 78 44 2c f0",
+      "new": "4f f0 ff 30 08 bd",
+      "fn": "red_ui_fn_C",
+      "rationale": "Skip 3x print_text(Red-State trio + countdown) + TOPRGU feed + mdelay(5000) + TOPRGU feed; keep preamble; return -1 identically to stock C exit (0x242A)."
+    }
+  ],
+  "encoding_provenance": {
+    "movs_r0_0": "halfword 0x2000, occurrences in stock e.g. 0x2346/0x2352/0x235E",
+    "pop_frame": "halfword 0xBD08, stock epilogues e.g. 0x2348/0x23D4/0x242E",
+    "mov_w_r0_minus1": "bytes 4F F0 FF 30, stock e.g. 0x242A (fn C own exit) / 0x2458 (dispatcher)"
+  },
+  "semantics": {
+    "state_enum": {
+      "0": "green",
+      "1": "orange",
+      "2": "yellow",
+      "3": "red",
+      ">3": "unknown"
+    },
+    "decision_points_untouched": [
+      "warning_dispatcher@0x2440",
+      "log_boot_state_fn@0x2328",
+      "prop_append_fn@0x2470",
+      "caller_seq@0x24FA-0x2512"
+    ],
+    "return_contracts": {
+      "orange_ui_fn_B": 0,
+      "red_ui_fn_C": -1
+    }
+  }
+}

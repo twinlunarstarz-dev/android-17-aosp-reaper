@@ -1,0 +1,3 @@
+# No device-specific SELinux labels are invented in this skeleton.
+# Add file_contexts rules only after verifying the corresponding Lenovo files
+# and device nodes from the hash-gated backup images.

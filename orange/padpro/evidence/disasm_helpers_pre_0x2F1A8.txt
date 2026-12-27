@@ -1,0 +1,79 @@
+0x2F1A8: 0f b4            push     {r0, r1, r2, r3}
+0x2F1AA: 30 b5            push     {r4, r5, lr}
+0x2F1AC: c9 b0            sub      sp, #0x124
+0x2F1AE: 4c ab            add      r3, sp, #0x130
+0x2F1B0: 02 ac            add      r4, sp, #8
+0x2F1B2: 20 46            mov      r0, r4
+0x2F1B4: 53 f8 04 1b      ldr      r1, [r3], #4
+0x2F1B8: 1a 46            mov      r2, r3
+0x2F1BA: 01 93            str      r3, [sp, #4]
+0x2F1BC: 00 f0 d2 fe      bl       #0x2ff64
+0x2F1C0: 20 46            mov      r0, r4
+0x2F1C2: ff f7 d7 ff      bl       #0x2f174
+0x2F1C6: 49 b0            add      sp, #0x124
+0x2F1C8: bd e8 30 40      pop.w    {r4, r5, lr}
+0x2F1CC: 04 b0            add      sp, #0x10
+0x2F1CE: 70 47            bx       lr
+0x2F1D0: 00 28            cmp      r0, #0
+0x2F1D2: 18 db            blt      #0x2f206
+0x2F1D4: 0c 4b            ldr      r3, [pc, #0x30]  ; pool@0x2F208 D=758486
+0x2F1D6: 7b 44            add      r3, pc
+0x2F1D8: 1a 68            ldr      r2, [r3]
+0x2F1DA: d3 6b            ldr      r3, [r2, #0x3c]
+0x2F1DC: b0 eb 13 1f      cmp.w    r0, r3, lsr #4
+0x2F1E0: b4 bf            ite      lt
+0x2F1E2: 01 23            movlt    r3, #1
+0x2F1E4: 00 23            movge    r3, #0
+0x2F1E6: 00 29            cmp      r1, #0
+0x2F1E8: b4 bf            ite      lt
+0x2F1EA: 00 23            movlt    r3, #0
+0x2F1EC: 03 f0 01 03      andge    r3, r3, #1
+0x2F1F0: 4b b1            cbz      r3, #0x2f206
+0x2F1F2: 93 6b            ldr      r3, [r2, #0x38]
+0x2F1F4: b1 eb d3 0f      cmp.w    r1, r3, lsr #3
+0x2F1F8: 05 dc            bgt      #0x2f206
+0x2F1FA: 04 4a            ldr      r2, [pc, #0x10]  ; pool@0x2F20C D=758430
+0x2F1FC: 04 4b            ldr      r3, [pc, #0x10]  ; pool@0x2F210 D=758448
+0x2F1FE: 7a 44            add      r2, pc
+0x2F200: 7b 44            add      r3, pc
+0x2F202: 10 60            str      r0, [r2]
+0x2F204: 19 60            str      r1, [r3]
+0x2F206: 70 47            bx       lr
+0x2F208: d6 92            str      r2, [sp, #0x358]
+0x2F20A: 0b 00            movs     r3, r1
+0x2F20C: 9e 92            str      r2, [sp, #0x278]
+0x2F20E: 0b 00            movs     r3, r1
+0x2F210: b0 92            str      r2, [sp, #0x2c0]
+0x2F212: 0b 00            movs     r3, r1
+0x2F214: 02 4b            ldr      r3, [pc, #8]  ; pool@0x2F220 D=758422
+0x2F216: 7b 44            add      r3, pc
+0x2F218: 1b 68            ldr      r3, [r3]
+0x2F21A: d8 6b            ldr      r0, [r3, #0x3c]
+0x2F21C: 00 09            lsrs     r0, r0, #4
+0x2F21E: 70 47            bx       lr
+0x2F220: 96 92            str      r2, [sp, #0x258]
+0x2F222: 0b 00            movs     r3, r1
+0x2F224: 0a 4b            ldr      r3, [pc, #0x28]  ; pool@0x2F250 D=758402
+0x2F226: 00 21            movs     r1, #0
+0x2F228: 10 b5            push     {r4, lr}
+0x2F22A: 7b 44            add      r3, pc
+0x2F22C: 1b 68            ldr      r3, [r3]
+0x2F22E: 9a 69            ldr      r2, [r3, #0x18]
+0x2F230: d8 68            ldr      r0, [r3, #0xc]
+0x2F232: 00 f0 5c ef      blx      #0x300ec
+0x2F236: e5 f7 6f ff      bl       #0x15118
+0x2F23A: 04 46            mov      r4, r0
+0x2F23C: e5 f7 6e ff      bl       #0x1511c
+0x2F240: 03 46            mov      r3, r0
+0x2F242: 00 20            movs     r0, #0
+0x2F244: 22 46            mov      r2, r4
+0x2F246: 01 46            mov      r1, r0
+0x2F248: bd e8 10 40      pop.w    {r4, lr}
+0x2F24C: d1 f7 b2 bb      b.w      #0x9b4
+0x2F250: 82 92            str      r2, [sp, #0x208]
+0x2F252: 0b 00            movs     r3, r1
+0x2F254: f8 b5            push     {r3, r4, r5, r6, r7, lr}
+0x2F256: d1 f7 eb fb      bl       #0xa30
+0x2F25A: 4a 4b            ldr      r3, [pc, #0x128]  ; pool@0x2F384 D=758352
+0x2F25C: 7b 44            add      r3, pc
+0x2F25E: 18 60            str      r0, [r3]

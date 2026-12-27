@@ -1,0 +1,53 @@
+0x024E4: 43 f9 05 46      vst1.8   {d20, d21, d22}, [r3], r5
+0x024E8: 18 b9            cbnz     r0, #0x24f2
+0x024EA: 01 9b            ldr      r3, [sp, #4]
+0x024EC: 01 2b            cmp      r3, #1
+0x024EE: 16 d0            beq      #0x251e
+0x024F0: 83 b1            cbz      r3, #0x2514
+0x024F2: 1b 4b            ldr      r3, [pc, #0x6c]  ; pool@0x2560 D=80
+0x024F4: 03 22            movs     r2, #3
+0x024F6: e3 58            ldr      r3, [r4, r3]
+0x024F8: 1a 60            str      r2, [r3]
+0x024FA: ff f7 15 ff      bl       #0x2328
+0x024FE: 08 b1            cbz      r0, #0x2504
+0x02500: 03 b0            add      sp, #0xc
+0x02502: f0 bd            pop      {r4, r5, r6, r7, pc}
+0x02504: ff f7 9c ff      bl       #0x2440
+0x02508: 00 28            cmp      r0, #0
+0x0250A: f9 d1            bne      #0x2500
+0x0250C: ff f7 b0 ff      bl       #0x2470
+0x02510: 03 b0            add      sp, #0xc
+0x02512: f0 bd            pop      {r4, r5, r6, r7, pc}
+0x02514: 12 4b            ldr      r3, [pc, #0x48]  ; pool@0x2560 D=80
+0x02516: 01 22            movs     r2, #1
+0x02518: e3 58            ldr      r3, [r4, r3]
+0x0251A: 1a 60            str      r2, [r3]
+0x0251C: ed e7            b        #0x24fa
+0x0251E: 10 4b            ldr      r3, [pc, #0x40]  ; pool@0x2560 D=80
+0x02520: e4 58            ldr      r4, [r4, r3]
+0x02522: 23 68            ldr      r3, [r4]
+0x02524: 00 2b            cmp      r3, #0
+0x02526: e8 d0            beq      #0x24fa
+0x02528: 32 f0 9c fe      bl       #0x35264
+0x0252C: 28 46            mov      r0, r5
+0x0252E: 25 60            str      r5, [r4]
+0x02530: 01 f0 0e ff      bl       #0x4350
+0x02534: 38 46            mov      r0, r7
+0x02536: 31 46            mov      r1, r6
+0x02538: 33 f0 92 fc      bl       #0x35e60
+0x0253C: 08 b9            cbnz     r0, #0x2542
+0x0253E: 20 60            str      r0, [r4]
+0x02540: db e7            b        #0x24fa
+0x02542: 47 f2 1d 03      movw     r3, #0x701d
+0x02546: 98 42            cmp      r0, r3
+0x02548: 04 bf            itt      eq
+0x0254A: 02 23            moveq    r3, #2
+0x0254C: 23 60            streq    r3, [r4]
+0x0254E: d4 d0            beq      #0x24fa
+0x02550: 03 23            movs     r3, #3
+0x02552: 23 60            str      r3, [r4]
+0x02554: 32 f0 86 fe      bl       #0x35264
+0x02558: cf e7            b        #0x24fa
+0x0255A: 00 bf            nop      
+0x0255C: 94 6e            ldr      r4, [r2, #0x68]
+0x0255E: 0d 00            movs     r5, r1

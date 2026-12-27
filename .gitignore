@@ -1,0 +1,13 @@
+.repo/
+out/
+**/.repo/
+**/.git/
+**/out/
+**/logs/
+**/__pycache__/
+**/*.py[cod]
+**/*.log
+**/AndroidBackup/
+**/stock/
+**/.dryrun-tmp/
+*.tmp

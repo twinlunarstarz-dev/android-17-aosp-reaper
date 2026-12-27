@@ -1,0 +1,14 @@
+genrule {
+    name: "vk_swiftshader_icd_padpro_gen",
+    srcs: ["//external/swiftshader:swiftshader_icd_json_template"],
+    out: ["vk_swiftshader_icd.json"],
+    cmd: "sed -e 's|$${ICD_LIBRARY_PATH}|../../../lib64/hw/vulkan.pastel.so|g' $(in) > $(out)",
+}
+
+prebuilt_etc {
+    name: "vk_swiftshader_icd_padpro_json",
+    filename: "vk_swiftshader_icd.json",
+    sub_dir: "vulkan/icd.d",
+    vendor: true,
+    src: ":vk_swiftshader_icd_padpro_gen",
+}

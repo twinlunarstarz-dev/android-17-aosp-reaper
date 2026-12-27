@@ -1,0 +1,3 @@
+# SwiftShader needs executable memory; mirrors the cuttlefish workaround
+# TODO(b/65201432) verified live in shared/swiftshader/sepolicy/surfaceflinger.te.
+allow surfaceflinger self:process execmem;

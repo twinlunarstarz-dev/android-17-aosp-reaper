@@ -1,0 +1,113 @@
+=== PATCHED orange_warning_ui_fn @0x408D4..0x40918 (stub + unreachable remainder)
+0x408D4: 08 b5        push     {r3, lr}
+0x408D6: ef f7 23 fd  bl       #0x30320
+0x408DA: ef f7 1b fd  bl       #0x30314
+0x408DE: 00 eb d0 70  add.w    r0, r0, r0, lsr #31
+0x408E2: 00 21        movs     r1, #0
+0x408E4: 40 10        asrs     r0, r0, #1
+0x408E6: ef f7 f7 fc  bl       #0x302d8
+0x408EA: 00 20        movs     r0, #0
+0x408EC: 08 bd        pop      {r3, pc}
+0x408EE: ef f7 df fc  bl       #0x302b0
+0x408F2: 0a 48        ldr      r0, [pc, #0x28]
+0x408F4: 78 44        add      r0, pc
+0x408F6: ef f7 db fc  bl       #0x302b0
+0x408FA: 09 48        ldr      r0, [pc, #0x24]
+0x408FC: 78 44        add      r0, pc
+0x408FE: ef f7 d7 fc  bl       #0x302b0
+0x40902: c6 f7 d3 fb  bl       #0x70ac
+0x40906: 41 f2 88 30  movw     r0, #0x1388
+0x4090A: c4 f7 c7 f8  bl       #0x4a9c
+0x4090E: c6 f7 cd fb  bl       #0x70ac
+0x40912: 00 20        movs     r0, #0
+0x40914: 08 bd        pop      {r3, pc}
+0x40916: 00 bf        nop      
+
+=== PATCHED red_warning_ui_fn @0x40924..0x409E0 (live preamble, stub, unreachable remainder, live '/' strip path)
+0x40924: f0 b5        push     {r4, r5, r6, r7, lr}
+0x40926: 00 24        movs     r4, #0
+0x40928: 89 b0        sub      sp, #0x24
+0x4092A: 6f 46        mov      r7, sp
+0x4092C: 00 94        str      r4, [sp]
+0x4092E: 01 94        str      r4, [sp, #4]
+0x40930: 02 94        str      r4, [sp, #8]
+0x40932: 03 94        str      r4, [sp, #0xc]
+0x40934: 04 94        str      r4, [sp, #0x10]
+0x40936: 05 94        str      r4, [sp, #0x14]
+0x40938: 06 94        str      r4, [sp, #0x18]
+0x4093A: 07 94        str      r4, [sp, #0x1c]
+0x4093C: 98 b1        cbz      r0, #0x40966
+0x4093E: 06 46        mov      r6, r0
+0x40940: f0 f7 a2 fe  bl       #0x31688
+0x40944: 33 78        ldrb     r3, [r6]
+0x40946: 1f 28        cmp      r0, #0x1f
+0x40948: a8 bf        it       ge
+0x4094A: 1f 20        movge    r0, #0x1f
+0x4094C: 05 46        mov      r5, r0
+0x4094E: 2f 2b        cmp      r3, #0x2f
+0x40950: 38 d0        beq      #0x409c4
+0x40952: 2a 46        mov      r2, r5
+0x40954: 31 46        mov      r1, r6
+0x40956: 68 46        mov      r0, sp
+0x40958: 6f 46        mov      r7, sp
+0x4095A: f0 f7 fe ec  blx      #0x31358
+0x4095E: 08 ab        add      r3, sp, #0x20
+0x40960: 1d 44        add      r5, r3
+0x40962: 05 f8 20 4c  strb     r4, [r5, #-0x20]
+0x40966: ef f7 db fc  bl       #0x30320
+0x4096A: ef f7 d3 fc  bl       #0x30314
+0x4096E: 00 eb d0 70  add.w    r0, r0, r0, lsr #31
+0x40972: 00 21        movs     r1, #0
+0x40974: 40 10        asrs     r0, r0, #1
+0x40976: ef f7 af fc  bl       #0x302d8
+0x4097A: 4f f0 ff 30  mov.w    r0, #-1
+0x4097E: 09 b0        add      sp, #0x24
+0x40980: f0 bd        pop      {r4, r5, r6, r7, pc}
+0x40982: 18 48        ldr      r0, [pc, #0x60]
+0x40984: 78 44        add      r0, pc
+0x40986: ef f7 93 fc  bl       #0x302b0
+0x4098A: 17 48        ldr      r0, [pc, #0x5c]
+0x4098C: 78 44        add      r0, pc
+0x4098E: ef f7 8f fc  bl       #0x302b0
+0x40992: 16 48        ldr      r0, [pc, #0x58]
+0x40994: 39 46        mov      r1, r7
+0x40996: 78 44        add      r0, pc
+0x40998: ef f7 8a fc  bl       #0x302b0
+0x4099C: 14 48        ldr      r0, [pc, #0x50]
+0x4099E: 78 44        add      r0, pc
+0x409A0: ef f7 86 fc  bl       #0x302b0
+0x409A4: 13 48        ldr      r0, [pc, #0x4c]
+0x409A6: 78 44        add      r0, pc
+0x409A8: ef f7 82 fc  bl       #0x302b0
+0x409AC: c6 f7 7e fb  bl       #0x70ac
+0x409B0: 41 f2 88 30  movw     r0, #0x1388
+0x409B4: c4 f7 72 f8  bl       #0x4a9c
+0x409B8: c6 f7 78 fb  bl       #0x70ac
+0x409BC: 4f f0 ff 30  mov.w    r0, #-1
+0x409C0: 09 b0        add      sp, #0x24
+0x409C2: f0 bd        pop      {r4, r5, r6, r7, pc}
+0x409C4: 45 1e        subs     r5, r0, #1
+0x409C6: 31 46        mov      r1, r6
+0x409C8: 2a 46        mov      r2, r5
+0x409CA: 0d f1 01 00  add.w    r0, sp, #1
+0x409CE: f0 f7 c4 ec  blx      #0x31358
+0x409D2: 08 ab        add      r3, sp, #0x20
+0x409D4: 6f 46        mov      r7, sp
+0x409D6: 1d 44        add      r5, r3
+0x409D8: 05 f8 20 4c  strb     r4, [r5, #-0x20]
+0x409DC: c3 e7        b        #0x40966
+0x409DE: 00 bf        nop      
+
+=== diff byte map
+0x408ea 0xb -> 0x0
+0x408eb 0x48 -> 0x20
+0x408ec 0x78 -> 0x8
+0x408ed 0x44 -> 0xbd
+0x4097a 0x19 -> 0x4f
+0x4097b 0x48 -> 0xf0
+0x4097c 0x78 -> 0xff
+0x4097d 0x44 -> 0x30
+0x4097e 0xef -> 0x9
+0x4097f 0xf7 -> 0xb0
+0x40980 0x97 -> 0xf0
+0x40981 0xfc -> 0xbd

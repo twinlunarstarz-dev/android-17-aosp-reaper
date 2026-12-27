@@ -1,0 +1,3 @@
+# No device-specific property labels are invented in this skeleton.
+# Add property_contexts rules only after verifying the corresponding Lenovo
+# properties and their required SELinux labels.

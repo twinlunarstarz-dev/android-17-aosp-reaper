@@ -1,0 +1,35 @@
+Android 17 master publication verification
+Generated: 2026-12-27T07:47:28.802747+00:00
+Scope: host-side file, hash, syntax, diff, and secret checks only; no device contact, flash, reboot, push, or Soong build.
+
+1. Provenance and source comparisons
+Upstream ls-remote: tag object d40c0472bd677a097185b4a934b80b604fbd0055; peeled commit 8946a827cad2f74782fc4aa96ce9196e56a40d15 (exit 0)
+Upstream root default.xml and GLOBAL-PREUPLOAD.cfg byte comparisons: 2/2 PASS
+Upstream root files vs export aosp/ copies: 2/2 byte-identical
+Approved export commit: 91becca69c0c9cc527c9a3800d529e7610454130
+Export files copied: 56/56
+Final export comparison: 51/56 byte-identical; intentional modifications: INVENTORY.tsv, PUBLISH-ALLOWLIST.txt, README.md, SHA256SUMS.txt, VERIFICATION.txt
+Final repository file count: 60
+
+2. Checksum verification
+Root SHA256SUMS: exit 0, 58/58 OK, 0 failed
+Pad Pro kit SHA256SUMS: exit 0, 14/14 OK, 0 failed
+Lenovo kit SHA256SUMS: exit 0, 18/18 OK, 0 failed
+INVENTORY.tsv: 57 rows, all sizes and hashes verified
+DIFF-INVENTORY.tsv: 56 source/diff rows; generated checksum/inventory/verification files are covered by root SHA256SUMS instead
+
+3. Syntax and content checks
+Python AST parse: 10/10 PASS
+JSON parse: 4/4 PASS
+XML parse: default.xml and aosp/default.xml PASS
+Bash -n orange/lenovo/scripts/runbook_dryrun.sh: exit 0
+Secret/sensitive marker scan: 0 hits after manual review of two upstream snippet project-name false positives
+Host absolute-path scan: 0 matches
+Excluded metadata/output/cache/log path scan: 0 matches
+Sealed Pad Pro image: size and SHA-256 PASS
+Sealed Lenovo image: size and SHA-256 PASS
+
+4. Publication review
+PUBLICATION-REVIEW.md records the manual sensitive-path review and license/redistribution findings.
+No license/redistribution approval for sealed LK images or binary-derived evidence was found; external public redistribution remains blocked pending owner approval or a source-only variant.
+Local repository has no remotes. No push, device operation, build, or source-tree edit was performed.

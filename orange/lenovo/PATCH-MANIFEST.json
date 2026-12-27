@@ -1,0 +1,57 @@
+{
+  "artifact": "lk-noorange-v1.img",
+  "device": "Lenovo Tab M10 FHD TB-X606F (achilles6_row_wifi), MT6765/MT8768",
+  "base": {
+    "path": "stock/lk.img",
+    "sha256": "17598472eddedcd0d4c5d4a926b81b1cf015f928b37b1019c463a4ed20385055",
+    "size": 1048576
+  },
+  "patched_sha256": "6f1de4be2541bbc7b9fa28262ae241c5c32af27e20a9d5d84e886523e70ba7a4",
+  "edits": [
+    {
+      "id": "S1",
+      "offset": "0x408ea",
+      "old": "0b 48 78 44",
+      "new": "00 20 08 bd",
+      "fn": "orange_warning_ui_fn@0x408D4",
+      "rationale": "Skip 3x print_text (Orange-State trio) + TOPRGU feed + mdelay(5000) + TOPRGU feed; keep preamble; return 0 identically to stock."
+    },
+    {
+      "id": "S2",
+      "offset": "0x4097a",
+      "old": "19 48 78 44 ef f7 97 fc",
+      "new": "4f f0 ff 30 09 b0 f0 bd",
+      "fn": "red_warning_ui_fn@0x40924",
+      "rationale": "Skip 6x print_text (Red-State lines + countdown) + TOPRGU feed + mdelay(5000) + TOPRGU feed; keep preamble; restore frame and return -1 identically to stock exit."
+    }
+  ],
+  "encoding_provenance": {
+    "S1_movs_r0_0": "halfword 0x2000 - stock @0x40912 (orange fn own exit)",
+    "S1_pop_r3_pc": "halfword 0xBD08 - stock @0x40914 (orange fn own exit)",
+    "S2_mov_w_r0_minus1": "bytes 4F F0 FF 30 - stock @0x409BC (red fn own exit)",
+    "S2_add_sp_0x24": "halfword 0xB009 - stock @0x409C0 (red fn own exit)",
+    "S2_pop_r4_r7_pc": "halfword 0xBDF0 - stock @0x409C2 (red fn own exit)"
+  },
+  "semantics": {
+    "state_enum": {
+      "0": "green",
+      "1": "yellow",
+      "2": "orange",
+      "3": "red",
+      ">3": "unknown (log) / default-return-0 (dispatcher)"
+    },
+    "state_enum_note": "MT6765 LK enum differs from MT6735 PadPro LK: 1=yellow, 2=orange (PadPro: 1=orange, 2=yellow). Proven from both tbb dispatchers (2x table rule).",
+    "tbb_rule": "target = (tbb_addr + 4) + 2*table_byte (43/43 tables valid; 1x only 9/43)",
+    "decision_points_untouched": [
+      "warning_dispatcher@0x409F8",
+      "prop_append_fn@0x40A3C",
+      "log_boot_state_fn@0x40848",
+      "caller_seq@0x53608 (calls at 0x53760/0x53830/0x5383a/0x53852)",
+      "dm_verity_corruption_ui@0x53508 (separate screen, intentionally untouched)"
+    ],
+    "return_contracts": {
+      "orange_warning_ui_fn": 0,
+      "red_warning_ui_fn": -1
+    }
+  }
+}
