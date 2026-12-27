@@ -1,35 +1,38 @@
-Android 17 master publication verification
-Generated: 2026-12-27T07:47:28.802747+00:00
-Scope: host-side file, hash, syntax, diff, and secret checks only; no device contact, flash, reboot, push, or Soong build.
+Android 17 source-only public master verification
+Generated: 2026-12-27T07:54:13.310832+00:00
+Scope: host-side file, hash, syntax, diff, provenance, and secret checks only; no device contact, flash, reboot, push, or Soong build.
 
 1. Provenance and source comparisons
 Upstream ls-remote: tag object d40c0472bd677a097185b4a934b80b604fbd0055; peeled commit 8946a827cad2f74782fc4aa96ce9196e56a40d15 (exit 0)
 Upstream root default.xml and GLOBAL-PREUPLOAD.cfg byte comparisons: 2/2 PASS
 Upstream root files vs export aosp/ copies: 2/2 byte-identical
 Approved export commit: 91becca69c0c9cc527c9a3800d529e7610454130
-Export files copied: 56/56
-Final export comparison: 51/56 byte-identical; intentional modifications: INVENTORY.tsv, PUBLISH-ALLOWLIST.txt, README.md, SHA256SUMS.txt, VERIFICATION.txt
-Final repository file count: 60
+Private export: clean master, 56 tracked files; all 14 excluded payloads retained
+Non-excluded export comparison: 30/42 byte-identical; 12 intentional source-only/generated revisions recorded in DIFF-INVENTORY.tsv and PUBLISH-ALLOWLIST.txt
+Final source-only repository file count: 46
 
 2. Checksum verification
-Root SHA256SUMS: exit 0, 58/58 OK, 0 failed
-Pad Pro kit SHA256SUMS: exit 0, 14/14 OK, 0 failed
-Lenovo kit SHA256SUMS: exit 0, 18/18 OK, 0 failed
-INVENTORY.tsv: 57 rows, all sizes and hashes verified
-DIFF-INVENTORY.tsv: 56 source/diff rows; generated checksum/inventory/verification files are covered by root SHA256SUMS instead
+Root SHA256SUMS: exit 0, 44/44 OK, 0 failed
+Pad Pro kit SHA256SUMS: exit 0, 8/8 OK, 0 failed
+Lenovo kit SHA256SUMS: exit 0, 10/10 OK, 0 failed
+INVENTORY.tsv: 43 rows, all sizes and hashes verified; path set matches the published inventory
+DIFF-INVENTORY.tsv: 56 source/diff rows; 42 published rows and 14 private exclusions; generated checksum/inventory/verification files are covered by root SHA256SUMS instead
 
 3. Syntax and content checks
 Python AST parse: 10/10 PASS
-JSON parse: 4/4 PASS
+JSON parse: 2/2 PASS
 XML parse: default.xml and aosp/default.xml PASS
 Bash -n orange/lenovo/scripts/runbook_dryrun.sh: exit 0
-Secret/sensitive marker scan: 0 hits after manual review of two upstream snippet project-name false positives
+Secret/sensitive marker scan: 0 hits; upstream snippet project names were re-inspected and are manifest project paths, not device serials
 Host absolute-path scan: 0 matches
 Excluded metadata/output/cache/log path scan: 0 matches
-Sealed Pad Pro image: size and SHA-256 PASS
-Sealed Lenovo image: size and SHA-256 PASS
+Excluded payload check: 0 sealed images, 0 evidence files, 0 tracked excluded paths
+Private sealed image hashes: Pad Pro and Lenovo PASS
 
 4. Publication review
 PUBLICATION-REVIEW.md records the manual sensitive-path review and license/redistribution findings.
-No license/redistribution approval for sealed LK images or binary-derived evidence was found; external public redistribution remains blocked pending owner approval or a source-only variant.
-Local repository has no remotes. No push, device operation, build, or source-tree edit was performed.
+The 14 sealed/evidence payloads are excluded from this source-only master and remain only in the complete approved private export.
+Local repository has only the master branch and no remotes. No push, device operation, Soong build, or edit to the private export/source checkout was performed.
+
+5. Final repository state
+Clean status: git status --porcelain produced no output after the source-only commit (exit 0).

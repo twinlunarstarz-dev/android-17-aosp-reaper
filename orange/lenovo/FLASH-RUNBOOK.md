@@ -10,6 +10,8 @@ This card (t_85fcd274) performed **zero device contact**; no flash, BROM, or fas
 
 Evidence labels: **[V]** live host file/hash/disassembly output; **[I]** static reverse-engineering inference; **[U]** requires the orchestrator-owned device window.
 
+**Source-only publication:** `lk-noorange-v1.img`, `stock/lk.img`, and all `evidence/` payload files are private inputs restored only from the complete approved private export (commit `91becca69c0c9cc527c9a3800d529e7610454130`). They are not included in this public tree. The kit `SHA256SUMS.txt` covers public files only; verify restored private inputs against the recorded hashes before any use.
+
 ## Target partitions and authorization
 
 The backup records explicitly identify [V]:
@@ -30,9 +32,10 @@ All file-backed dd/hash steps are exercised by `scripts/runbook_dryrun.sh`; the 
 ```sh
 cd ./
 sha256sum -c SHA256SUMS.txt
+sha256sum lk-noorange-v1.img stock/lk.img
 ```
 
-Expected: every line `OK`, including `lk-noorange-v1.img: OK`. Any mismatch or missing file means **STOP**.
+Expected: every public-file line `OK`, followed by the recorded patched and stock image hashes. Any mismatch or missing private input means **STOP**.
 
 ## F2 — Stage images and verify staged hashes (abort on mismatch)
 
